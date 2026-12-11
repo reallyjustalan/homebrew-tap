@@ -1,6 +1,6 @@
 cask "notchodoro" do
-  version "1.0"
-  sha256 "16dda55663ce072a22d2de336a8c3b61848d110aa7061d02219915b468c2405b"
+  version "2.0"
+  sha256 "798192f3f61e1fd0a40fab24b22409f6ea33ccbe5b7dbe0627d461596dcae867"
 
   url "https://github.com/reallyjustalan/notchodoro/releases/download/v#{version}/Notchodoro-#{version}.zip"
   name "Notchodoro"
