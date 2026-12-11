@@ -7,7 +7,7 @@ cask "notchodoro" do
   desc "Menu bar pomodoro timer that draws a progress line around the MacBook notch"
   homepage "https://github.com/reallyjustalan/notchodoro"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Notchodoro.app"
 
